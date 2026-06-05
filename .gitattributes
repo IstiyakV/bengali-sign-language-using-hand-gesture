@@ -1,0 +1,9 @@
+* text=auto eol=lf
+
+*.7z binary
+*.h5 binary
+*.jpg binary
+*.png binary
+*.db binary
+*.ttf binary
+*.ttc binary
